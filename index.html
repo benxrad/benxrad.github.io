@@ -19,6 +19,7 @@
     <meta name="twitter:image" content="/og-portfolio.svg">
     <meta name="theme-color" content="#f97316">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
     <script>
     const savedTheme = (() => {
       try {
@@ -70,10 +71,137 @@
 }
 </script>
     <script type="module" crossorigin="" src="/assets/index-XNxdzGsU.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   </head>
   <body>
+    <!-- navbar -->
+     <nav
+  class="flex-no-wrap fixed top-0 flex w-full items-center justify-between bg-black-900 py-2 shadow-md shadow-black/5 dark:bg-neutral-800 dark:shadow-black/10 lg:flex-wrap lg:justify-start lg:py-4">
+  <div class="flex w-full flex-wrap items-center justify-between px-3">
+    <!-- Hamburger button for mobile view -->
+    <button
+      class="block border-0 bg-transparent px-2 text-neutral-500 hover:no-underline hover:shadow-none focus:no-underline focus:shadow-none focus:outline-none focus:ring-0 dark:text-neutral-200 lg:hidden"
+      type="button"
+      data-twe-collapse-init
+      data-twe-target="#navbarSupportedContent1"
+      aria-controls="navbarSupportedContent1"
+      aria-expanded="false"
+      aria-label="Toggle navigation">
+      <!-- Hamburger icon -->
+
+
+    <a style="background: #000000; border-radius: 0px; padding: 7px;padding-left: 5px;padding-right: 5px;font-size: 14px;" href="#about">
+      <i class="fa fa-info" style="padding-right:10px;font-size:14px;color:rgb(221, 255, 71);"></i>About</a>   
+    <a style="background: #000000; border-radius: 0px; padding: 7px;padding-left: 5px;padding-right: 5px;font-size: 14px" href="#projects">
+      <i class="fa fa-gear" style="padding-right:10px;font-size:14px;color:rgb(255, 213, 0);"></i>Projects</a>
+  </p>
+
+    </button>
+<!-- ================================================================-->
+ 
+ <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+    <!-- Collapsible navigation container -->
+    <div
+      class="!visible hidden flex-grow basis-[100%] items-center lg:!flex lg:basis-auto"
+      id="navbarSupportedContent1"
+      data-twe-collapse-item>
+      <!-- Logo -->
+      <a
+        class="mb-4 me-5 ms-2 mt-3 flex items-center text-neutral-900 hover:text-neutral-900 focus:text-neutral-900 dark:text-neutral-200 dark:hover:text-neutral-400 dark:focus:text-neutral-400 lg:mb-0 lg:mt-0"
+        href="#">
+        <img
+          src="https://cdn-icons-png.flaticon.com/128/233/233992.png"
+          style="height: 25px"
+          alt="TE Logo"
+          loading="lazy" />
+      </a>
+      <!-- Left navigation links -->
+      <ul
+        class="list-style-none me-auto flex flex-col ps-0 lg:flex-row"
+        data-twe-navbar-nav-ref>
+        
+                <!-- About me link -->
+        <li class="mb-4 lg:mb-0 lg:pe-2" data-twe-nav-item-ref>
+          <a
+            class="text-neutral-500 transition duration-200 hover:text-neutral-700 hover:ease-in-out focus:text-neutral-700 disabled:text-black/30 motion-reduce:transition-none dark:text-neutral-200 dark:hover:text-neutral-300 dark:focus:text-neutral-300 lg:px-2 [&.active]:text-black/90 dark:[&.active]:text-neutral-400"
+            href="#about"
+            data-twe-nav-link-ref
+            >About</a
+          >
+        </li>
+        
+        <li class="mb-4 lg:mb-0 lg:pe-2" data-twe-nav-item-ref>
+          <!-- Projects link -->
+          <a
+            class="text-neutral-500 transition duration-200 hover:text-neutral-700 hover:ease-in-out focus:text-neutral-700 disabled:text-black/30 motion-reduce:transition-none dark:text-neutral-200 dark:hover:text-neutral-300 dark:focus:text-neutral-300 lg:px-2 [&.active]:text-black/90 dark:[&.active]:text-zinc-400"
+            href="#projects"
+            data-twe-nav-link-ref
+            >Projects</a
+          >
+        </li>
+
+        <!-- Testimonials link -->
+        <li class="mb-4 lg:mb-0 lg:pe-2" data-twe-nav-item-ref>
+          <a
+            class="text-neutral-500 transition duration-200 hover:text-neutral-700 hover:ease-in-out focus:text-neutral-700 disabled:text-black/30 motion-reduce:transition-none dark:text-neutral-200 dark:hover:text-neutral-300 dark:focus:text-neutral-300 lg:px-2 [&.active]:text-black/90 dark:[&.active]:text-neutral-400"
+            href="#experience"
+            data-twe-nav-link-ref
+            >Experience</a
+          >
+        </li>
+        <!-- Contact link -->
+        <li class="mb-4 lg:mb-0 lg:pe-2" data-twe-nav-item-ref>
+          <a
+            class="text-neutral-500 transition duration-200 hover:text-neutral-700 hover:ease-in-out focus:text-neutral-700 disabled:text-black/30 motion-reduce:transition-none dark:text-neutral-200 dark:hover:text-neutral-300 dark:focus:text-neutral-300 lg:px-2 [&.active]:text-black/90 dark:[&.active]:text-neutral-400"
+            href="#contact"
+            data-twe-nav-link-ref
+            >Contact</a
+          >
+        </li>
+      </ul>
+    </div>
+
+    <!-- Right elements -->
+    <div class="relative flex items-center">
+      <!-- YouTube Icon -->
+      <a
+        class="me-4 text-neutral-600 transition duration-200 hover:text-neutral-700 hover:ease-in-out focus:text-neutral-700 disabled:text-black/30 motion-reduce:transition-none dark:text-neutral-200 dark:hover:text-neutral-300 dark:focus:text-neutral-300 [&.active]:text-black/90 dark:[&.active]:text-neutral-400"
+        href="https://github.com/benxrad">
+        <span class="[&>svg]:w-5">
+          <i class="fa fa-github" style="font-size:17px;color:rgb(255, 255, 255);"></i>
+        </span>
+      </a>
+
+      <!-- Facebook Icon -->
+      <a
+        class="me-4 text-neutral-600 transition duration-200 hover:text-neutral-700 hover:ease-in-out focus:text-neutral-700 disabled:text-black/30 motion-reduce:transition-none dark:text-neutral-200 dark:hover:text-neutral-300 dark:focus:text-neutral-300 [&.active]:text-black/90 dark:[&.active]:text-neutral-400"
+        href="mailto:bensalehix@gmail.com">
+        <span class="[&>svg]:w-5">
+          <i class="fa fa-envelope" style="font-size:17px;color:rgb(255, 255, 255);"></i>
+        </span>
+      </a>
+<!-- in -->
+   <a
+        class="me-4 text-neutral-600 transition duration-200 hover:text-neutral-700 hover:ease-in-out focus:text-neutral-700 disabled:text-black/30 motion-reduce:transition-none dark:text-neutral-200 dark:hover:text-neutral-300 dark:focus:text-neutral-300 [&.active]:text-black/90 dark:[&.active]:text-neutral-400"
+        href="https://www.linkedin.com/in/bensalehi/">
+        <span class="[&>svg]:w-5">
+                   <i class="fa fa-linkedin" style="font-size:17px;color:rgb(255, 255, 255);"></i>
+        </span>
+      </a>
+      <!-- Instagram Icon -->
+      <a
+        class="me-4 text-neutral-600 transition duration-200 hover:text-neutral-700 hover:ease-in-out focus:text-neutral-700 disabled:text-black/30 motion-reduce:transition-none dark:text-neutral-200 dark:hover:text-neutral-300 dark:focus:text-neutral-300 [&.active]:text-black/90 dark:[&.active]:text-neutral-400"
+        href="https://instagram.com/mr.techdev">
+        <span class="[&>svg]:w-5">
+                   <i class="fa fa-instagram" style="font-size:17px;color:rgb(255, 255, 255);"></i>
+        </span>
+      </a>
+    </div>
+  </div>
+</nav>
+     <!-- navbar -->
     <div id="root">
-      <div class="min-h-screen bg-white dark:bg-neutral-950 text-[#0B0B0B] dark:text-neutral-100 antialiased selection:bg-orange-100 dark:selection:bg-orange-900">
+      <div id="about" class="min-h-screen bg-white dark:bg-neutral-950 text-[#0B0B0B] dark:text-neutral-100 antialiased selection:bg-orange-100 dark:selection:bg-orange-900">
         <div class="max-w-[800px] mx-auto px-6 py-16 md:py-24 space-y-24" style="opacity: 1; transform: none;">
           <header class="space-y-12">
             <div class="flex flex-col gap-5" style="opacity: 1; transform: none;">
@@ -127,7 +255,7 @@
 
 
 
-<p class="dark:bg-black-900 p-4 text border border-neutral-200 dark:border-neutral-700 rounded-lg text-yellow-800 dark:text-orange-200">
+<p class="dark:bg-black-900 p-4 text border border-neutral-200 dark:border-neutral-700 rounded-lg text-yellow-800 dark:text-orange-200" id="contact">
   Feel free to reach out through <strong>LinkedIn</strong> or <strong>email</strong>, I’m always happy to connect, so don’t hesitate to send me a message! 👋
 </p>
               </div>
@@ -172,7 +300,7 @@
 
 
           <!--PROJECTS-->
-          <section style="opacity: 1; transform: none;">
+          <section style="opacity: 1; transform: none;" id="projects">
             <h2 class="text-xs font-bold uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500 mb-8 border-b border-neutral-200 dark:border-neutral-800 pb-2">Featured Projects
             </h2>
             <div class="space-y-12">
@@ -327,7 +455,7 @@ your fellow pigs while navigating through a maze of obstacles.</p>
 
             </div>
           </section>
-          <section style="opacity: 1; transform: none;">
+          <section style="opacity: 1; transform: none;" id="experience">
             <h2 class="text-xs font-bold uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500 mb-8 border-b border-neutral-200 dark:border-neutral-800 pb-2">Professional Experience
             </h2>
             <div class="space-y-12">
