@@ -1,1 +1,24 @@
 
+
+              <div style="opacity: 1; transform: none;">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-4">
+            <img class="size-[40px] rounded-lg object-cover outline-yellow-500" src="assets/canonical_logo.jpeg">
+
+            </div>
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-baseline gap-1 mb-2">
+              
+                  <h3 class="text-lg font-bold text-neutral-900 dark:text-neutral-100">Canonical
+                  </h3>
+                  <span class="text-xs font-mono text-neutral-400 dark:text-neutral-500">May 2025 - Aug 2025
+                  </span>
+                </div>
+                <p class="text-m font-bold text-neutral-600 dark:text-neutral-300 mb-4">Junior Software Developer/Tester | Remote, Part-time
+                </p>
+            <p class="px-5 text-zinc-300 font-m">
+● Contributed to develop a monitoring stack for open-source tools<br>
+● Maintained container images and deployment configurations for monitoring services.<br>
+● Built backend services and automation tools using Python<br>
+● Wrote, tested and documented high quality code<br>
+● Worked with Git-based development workflows, CI/CD pipelines<br>
+            </p>          
+              </div>
