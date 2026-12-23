@@ -1,2 +1,0 @@
-# nimaxrad.github.io
-Website.
